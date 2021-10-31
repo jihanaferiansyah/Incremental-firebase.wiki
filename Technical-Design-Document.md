@@ -76,7 +76,7 @@ Pada penyimpanan local kita menambahkan code pada game manager untuk dapat melak
 ## 4.1. Class Diagram 
 ![Class Diagram](https://user-images.githubusercontent.com/49224537/136231862-072cbd51-1b33-422a-8a6f-7525096d2c68.jpg)
 ## 4.2. Activity Diagram
-![WhatsApp Image 2021-10-06 at 21 45 08](https://user-images.githubusercontent.com/49224537/136232260-847a378e-a6de-4dd0-8819-56a62897e1a3.jpeg)
+![](https://github.com/jihanaferiansyah/images/blob/main/Activity.drawio.png)
 
 # 5. Administrative Data
 ## 5.1 Cloud Storage
